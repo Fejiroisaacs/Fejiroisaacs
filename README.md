@@ -1,46 +1,24 @@
-# Hi, I'm Fejiro
+# Fejiro Anigboro
 
-## About Me
-My name is Fejiro (fay-JEE-roh) Anigboro (ah-neeg-BOH-roh). I'm a Masters student in Computer and Information Science at the University of Pennsylvania.
+*fay-JEE-roh ah-neeg-BOH-roh*
 
-- I'm currently working on [Jiro](https://jiro-app-3e88c.web.app/), [Lockerroom](https://teamlockerroom.app/) and [Research in Computational Biology](https://github.com/Fejiroisaacs/Mathieson_Research_Upenn)
-- Check out my [personal portfolio](https://fejiroisaacs.github.io/Personal-Portfolio/) to see featured projects, experience highlights, and more about my work
+Incoming software engineer at Google Ads and master's student in computer science at Penn. I like distributed systems, databases and networking.
 
-<!--
-👯 I'm looking to collaborate on<br>
-⚡ Fun fact: I have two high school degrees :)
--->
+[Portfolio](https://fejiroisaacs.github.io/Personal-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/fejiro-anigboro-274b80203)
 
-## Socials
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=githubpages&logoColor=white)](https://fejiroisaacs.github.io/Personal-Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fejiro-anigboro-274b80203)
+## Working on
 
-## Tech Stack
+- **[Jiro](https://jiro-app-3e88c.web.app/)**: a gym log, cookbook, journal and budget in one web app. Go, PostgreSQL, Angular.
+- **[LockerRoom](https://teamlockerroom.app/)**: playbook software for football coaches.
+- **[Computational biology research](https://github.com/Fejiroisaacs/Mathieson_Research_Upenn)**: machine learning for genomic data in the Mathieson Lab.
 
-**Languages**<br>
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=plastic&logo=r&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=white)
+## Selected work
 
-**Frameworks & Servers**<br>
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=plastic&logo=jinja&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-298729.svg?style=plastic&logo=gunicorn&logoColor=white)
+- **[PennCloud](https://fejiroisaacs.github.io/Personal-Portfolio/#penncloud)**: a cloud platform built from scratch in C++ by a team of four. I built the replicated storage. The source is private under course rules, but you can try a simulation.
+- **[File system](https://github.com/Fejiroisaacs/File-System)**, **[memory allocator](https://github.com/Fejiroisaacs/Memory-Manager)** and **[Unix shell](https://github.com/Fejiroisaacs/Shell)**, all in C.
+- **[Speech suppression audit](https://dl.acm.org/doi/10.1145/3757887.3763010)**: how AI content moderation treats speech about different identity groups. Best Paper, ACM EAAMO 2025.
 
-**Cloud & Databases**<br>
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=plastic&logo=digitalOcean&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white)
+## Tools
 
-**Data & ML**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black)
-
-**Tools**<br>
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-43B02A?style=plastic&logo=selenium&logoColor=white)
-
-## GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=fejiroisaacs&theme=radical&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=fejiroisaacs&theme=radical&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=fejiroisaacs&theme=radical&hide_border=true&layout=compact)
-
-## GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=fejiroisaacs&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-![](https://komarev.com/ghpvc/?username=fejiroisaacs&color=brightgreen)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Most used:** C++, C, Go, Python, TypeScript, PostgreSQL
+**Also:** Java, Angular, React, FastAPI, MongoDB, Docker, AWS, Google Cloud
