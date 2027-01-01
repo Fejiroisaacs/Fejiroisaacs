@@ -2,7 +2,7 @@
 
 *fay-JEE-roh ah-neeg-BOH-roh*
 
-Incoming software engineer at Google Ads and master's student in computer science at Penn. I like distributed systems, databases and networking.
+Incoming software engineer at Google Ads and master's student in computer science at UPenn. I am interested distributed systems and computer systems in general.
 
 [Portfolio](https://fejiroisaacs.github.io/Personal-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/fejiro-anigboro-274b80203)
 
